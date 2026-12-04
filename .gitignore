@@ -1,0 +1,21 @@
+# API key
+.env
+
+# Knowledge base
+ceylon_shield_knowledge_base/
+ceylon_shield_knowledge_base.zip
+
+# Vector
+chroma_db/
+chroma_db_staff/
+chroma_db_baseline/
+
+feedback.jsonl
+shieldbot_feedback.jsonl
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
